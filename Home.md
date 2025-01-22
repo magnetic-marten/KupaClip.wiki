@@ -2,7 +2,7 @@ Welcome to the KupaClip wiki!
 
 Prototype of main popup window:
 
-![Demo](https://github.com/user-attachments/assets/e9d80f8f-bd1f-44b0-a5fc-108cacf13dd5)
+[Demo](https://github.com/user-attachments/assets/e9d80f8f-bd1f-44b0-a5fc-108cacf13dd5)
 
 **Key Features:**
 
